@@ -20,7 +20,7 @@ export function summarizeRtcStats(stats) {
 export function observeRtc(room, onChange = () => {}) {
   const started = Date.now(), history = [], retained = {};
   const disposers = [], transportDisposers = [], engineDisposers = [];
-  let boundEngine;
+  let boundEngine, manager;
   let disposed = false, generation = 0, signal = false;
   const transports = {tx:undefined, rx:undefined};
   function listen(target, event, callback, list = disposers) {
@@ -45,7 +45,7 @@ export function observeRtc(room, onChange = () => {}) {
       return side.toUpperCase()+'='+value.ice+'/'+value.pc+'/'+value.negotiation
         +(s ? ';local='+s.localCandidates+';remote='+s.remoteCandidates+';relay='+s.relays+';pairs='+s.succeededPairs+';failedPairs='+s.failedPairs+';audioPackets='+s.audioPackets : '');
     };
-    return 'signal='+ (signal?'joined':'not-confirmed')+' | '+part('rx')+' | '+part('tx');
+    return 'mode='+safe(manager?.mode,new Set(['subscriber-primary','publisher-primary','publisher-only']))+';needsTX='+(manager?.needsPublisher===true?'true':manager?.needsPublisher===false?'false':'unknown')+';signal='+ (signal?'joined':'not-confirmed')+' | '+part('rx')+' | '+part('tx');
   }
   function publish() { if(!disposed) onChange(history.join('\n')); }
   function remember(event) {
@@ -71,6 +71,7 @@ export function observeRtc(room, onChange = () => {}) {
     remember(event);
   }
   function created(tx,rx) {
+    manager=room?.engine?.pcManager;
     transportDisposers.splice(0).forEach(dispose=>dispose());
     transports.tx=tx;transports.rx=rx;
     for(const transport of [tx,rx]) listen(transport,'stateChanged',()=>void sample(),transportDisposers);
@@ -93,6 +94,7 @@ export function observeRtc(room, onChange = () => {}) {
   return {
     sample:()=>sample('snapshot'),
     summary,
+    note(event) { if (['client-offer','client-offer-error'].includes(event)) remember(event); },
     dispose() {disposed=true;generation++;disposers.splice(0).forEach(fn=>fn());transportDisposers.splice(0).forEach(fn=>fn());engineDisposers.splice(0).forEach(fn=>fn());},
   };
 }

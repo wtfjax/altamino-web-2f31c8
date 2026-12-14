@@ -96,3 +96,28 @@ O estado anterior ao teardown é preservado porque o SDK pode fechar os PCs ante
 de rejeitar connect. O resumo acompanha erros; o histórico fica nos controles
 da sala, em “Diagnóstico local da conexão”. Isso é instrumentação, não correção
 ou validação da causa da falha.
+
+
+## Negociação ociosa após join autenticado
+
+Diagnóstico real observado: signal=joined, RX/TX new/new/stable,
+zero candidatos locais/remotos, pares e pacotes. Isso não comprova
+bloqueio de firewall ou credencial expirada: não houve progresso observado
+da negociação de mídia.
+
+Na versão JS 2.26.3, RTCEngine.join só chama negotiate inicialmente se
+!subscriberPrimary ou fastPublish. No modo subscriber-primary sem esses
+flags o SDK aguarda a oferta remota. A inspeção do APK identificou o cliente
+Android 2.29.0 e a mesma família de condições no engine ofuscado
+h40.invokeSuspend/t40.l; não demonstra que toda audiência Android negocia
+proativamente.
+
+rtc-handshake.js é uma hipótese de compatibilidade estritamente condicionada:
+após SignalConnected, apenas se o manager for subscriber-primary,
+needsPublisher=false e ambos os PCs continuarem new/stable, solicita uma
+única engine.negotiate por transporte. O SDK cria/negocia seus canais de dados,
+sem captura, publicação de mídia, mensagens fictícias, SDP artesanal ou mudança
+de token/papel. Não interfere com oferta recebida, fastPublish, conexão em curso
+ou single-PC. A confirmação depende do próximo teste real, não dos testes
+unitários. O diagnóstico registra client-offer/client-offer-error e a topologia
+para verificar se a condição foi encontrada.

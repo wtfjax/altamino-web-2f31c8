@@ -10,6 +10,7 @@ import { connectWithIceFallback } from './rtc-connect.js';
 import { callTermination, matchesCallRoom } from './call-events.js';
 import { startRtcLifecycle, rtcDisconnectIssue } from './rtc-lifecycle.js';
 import { observeRtc } from './rtc-diagnostics.js';
+import { installRtcHandshake } from './rtc-handshake.js';
 
 type Tile = { id: string; name: string; track?: PlayableTrack; local: boolean };
 
@@ -91,6 +92,11 @@ export default function CallPanel({ call, packet, onEnd, onNotice, onRequestPres
     const room = call.provider === 'agora' ? new AgoraRoom(call) : new Room({ adaptiveStream: true, dynacast: true, singlePeerConnection: false, disconnectOnPageLeave: true });
     roomRef.current = room;
     const monitor = room instanceof Room ? observeRtc(room, value => { if (!cancelled) setDiagnostic(value); }) : null;
+    const handshake = room instanceof Room ? installRtcHandshake(room, {
+      cancelled: () => cancelled || intentionalDisconnect.current,
+      onAttempt: () => { monitor?.note('client-offer'); setConnectionLabel('Negociando conexão de mídia…'); },
+      onError: () => monitor?.note('client-offer-error'),
+    }) : null;
     let lastSpeaking = '';
     const updateSpeaking = () => {
       if (cancelled) return;
@@ -200,6 +206,7 @@ export default function CallPanel({ call, packet, onEnd, onNotice, onRequestPres
       projectionTracks.current.forEach(track => track.stop());
       projectionTracks.current = [];
       if (objectUrl.current) URL.revokeObjectURL(objectUrl.current);
+      handshake?.dispose();
       monitor?.dispose();
       room.removeAllListeners();
       onMicrophoneState(false); onConnectionState(false); onRemoteAudioState(false); onSpeakingChanged([]);
