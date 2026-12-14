@@ -1,0 +1,12 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:clipChildren="false" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-2">
+  <com.narvii.chat.video.layout.VVContentLayout android:id="@id/vv_live_content" android:clipChildren="false" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-2">
+    <LinearLayout android:orientation="1" android:clipChildren="false" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-2">
+      <com.narvii.chat.screenroom.widgets.SRLiveUserLayout android:id="@id/live_user_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="-1" android:layout_height="@dimen/sr_live_user_container_height" android:layout_marginTop="@dimen/sr_portrait_margin" android:layout_marginBottom="@dimen/sr_portrait_margin_bottom"/>
+      <com.github.mmin18.widget.FlexLayout android:orientation="1" android:id="@id/voice_main_layout" android:background="@drawable/bg_rect_black_20_alpha_6_corner" android:paddingTop="10.000000dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-2">
+        <com.narvii.chat.video.layout.VoicePresenterLayout android:id="@id/participant_layout" android:tag="callCompetitor" android:clipChildren="false" android:layout_width="-1" android:layout_height="-2"/>
+        <com.narvii.chat.video.layout.LiveCallingLayout android:id="@id/call_layout" android:visibility="2" android:layout_width="-1" app:layout_height="min(screen.height*0.33,screen.width*1.0)"/>
+      </com.github.mmin18.widget.FlexLayout>
+      <include android:layout_width="-1" android:layout_height="-2" layout="@layout/layout_vv_folder_indicator"/>
+    </LinearLayout>
+  </com.narvii.chat.video.layout.VVContentLayout>
+</FrameLayout>

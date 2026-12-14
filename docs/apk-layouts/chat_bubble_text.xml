@@ -1,0 +1,6 @@
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+  <com.narvii.widget.ReplyParentLinearLayout android:gravity="0x00000010" android:orientation="1" android:id="@id/chat_content_layout" android:layout_width="-2" android:layout_height="-2">
+    <com.narvii.chat.ChatReplyLayout android:id="@id/reply_layout" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="3.000000dip" android:layout_marginBottom="5.000000dip" android:minHeight="25.000000dip"/>
+    <TextView android:textSize="15.000000dip" android:textColor="#FF222222" android:id="@id/text" android:layout_width="-2" android:layout_height="-2"/>
+  </com.narvii.widget.ReplyParentLinearLayout>
+</merge>

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.apk
+*.pcap
+*.keys
+*.log
+coverage/
+
+# Local deployment metadata and authentication files
+.vercel/
+.envrc
+.npmrc
+credentials*.json

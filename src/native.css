@@ -1,0 +1,263 @@
+@font-face{font-family:Roboto;src:url('/fonts/Roboto.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:swap}
+/*
+ * Chat measurements from APK 3.4.33730:
+ * chat_message_item: padding 6dp, avatar 40dp, nickname 12dp, text 15dp.
+ * chat_input_layout_new: menu/switcher 34dp, text 14dp, min-height 34dp.
+ * The outer desktop navigation is an adaptation; native chat remains phone-width.
+ */
+.workspace {
+  --accent:#00ce7d; --accent-text:#fff; --accent-soft:#e2f8f3;
+  --bg:#e5e7eb; --panel:#fff; --panel-2:#f5f5f5; --panel-3:#ededed;
+  --text:#222; --muted:#888; --line:#e5e5e5; --danger:#d73951;
+  background:#25272d; color:var(--text); font-family:Roboto,Arial,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+.workspace h1,.workspace h2,.workspace h3 {letter-spacing:0}
+.workspace .server-rail {background:#191b20;border:0;width:64px;padding:18px 8px}
+.workspace .server-rail .rail-divider {background:#414248}
+.workspace .server-rail .rail-home .brand-mark {background:#00ce7d;color:white;border-radius:50%;height:40px;width:40px}
+.workspace .server-rail .community-icon .avatar {border-radius:50%;height:40px;width:40px}
+.workspace .server-rail .rail-settings,.workspace .server-rail .rail-more {color:#ccc;background:transparent}
+.workspace .chat-sidebar {width:300px;background:#fff;border:0}
+.workspace .universe-picker {padding:18px;min-height:74px;background:var(--community-color,#00ce7d);color:white}
+.workspace .universe-picker .eyebrow {display:none}
+.workspace .universe-picker h1 {font-size:20px;font-weight:500;margin:0}
+.workspace .universe-picker>svg {color:white}
+.workspace .sidebar-section-title {margin:15px 16px 10px}
+.workspace .sidebar-section-title h2 {font-size:18px}
+.workspace .search-field {margin:0 14px;border-radius:3px;background:#f3f3f3}
+.workspace .chat-filters {margin:12px 14px;border-bottom:1px solid #eee;gap:15px}
+.workspace .chat-filters button {border:0;border-radius:0;padding:10px 0;font-size:12px}
+.workspace .chat-filters .selected {border-bottom:2px solid #00ce7d;background:none;color:#00a88e}
+.workspace .chat-list {padding:0}
+.workspace .chat-row {padding:14px 16px;margin:0;border:0;border-radius:0;border-bottom:1px solid #f2f2f2;gap:12px}
+.workspace .chat-row.selected {background:#effaf7}
+.workspace .chat-row.selected:before {display:none}
+.workspace .chat-row>.avatar {border-radius:50%;width:48px;height:48px}
+.workspace .chat-row-main b {font-size:15px;max-width:174px;font-weight:500}
+.workspace .chat-row-main time {font-size:10px}
+.workspace .chat-row-main>p {font-size:12px;margin-top:7px}
+.workspace .chat-meta {font-size:10px;margin-top:6px}
+.workspace .sidebar-bottom {font-size:10px;height:40px;padding:0 16px}
+.workspace .unread-badge {border-radius:20px;min-width:18px;height:18px;font-size:10px}
+.workspace .native-chat {
+  flex:0 1 414px; width:414px; max-width:414px; height:min(896px,calc(100dvh - 32px));
+  margin:auto; align-self:center; position:relative; overflow:hidden;
+  background-color:#55575d; background-position:center; background-size:cover; background-repeat:no-repeat;
+  border-radius:3px; box-shadow:0 8px 45px #0005; color:white;
+}
+.native-chat .chat-header {
+  height:58px; padding:0 10px 0 4px; gap:5px; border:0; color:white;
+  background:linear-gradient(#0007,#0000); z-index:2;
+}
+.native-chat .native-back {display:inline-flex;width:36px;height:44px;color:white}
+.apk-icon {display:block;width:26px;height:26px;object-fit:contain;flex-shrink:0}
+.native-back .apk-icon {width:24px;height:24px}
+.native-chat .chat-header-title {flex:1;min-width:0}
+.native-chat .chat-header-title h2 {font-size:20px;line-height:1.25;font-weight:700;max-width:none;text-shadow:0 1px 5px #0009}
+.native-member-count {font:inherit;white-space:nowrap}
+.native-chat .native-chat-settings {height:40px;width:38px;color:white}
+.native-chat .native-chat-settings .apk-icon {width:26px;height:26px}
+.native-chat .icon-button:hover {background:#ffffff20;color:white}
+.native-chat .native-announcement {display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:12px;background:#0004;color:white;flex-shrink:0}
+.native-announcement .apk-icon {height:23px;width:23px}
+.native-chat .conversation-layout {position:relative;flex:1;min-height:0;display:flex}
+.native-chat .conversation-column {min-height:0;min-width:0;flex:1;position:relative}
+.native-chat .message-list {background:none;padding:8px 6px 14px;scrollbar-gutter:auto;min-height:0;overflow-x:hidden;overflow-y:auto}
+.native-chat .message {padding:6px 0;margin:3px 0;gap:4px;align-items:flex-start}
+.native-chat .message-avatar {width:40px;padding-top:4px;flex-shrink:0}
+.native-chat .message-avatar .avatar {width:40px;height:40px;border-radius:50%;font-size:12px}
+.native-chat .message-avatar .avatar-portrait {inset:11%}
+.native-chat .message-avatar .avatar .avatar-frame-art {inset:0;width:100%;height:100%}
+.avatar.native-avatar {overflow:visible;border-radius:50%;background:transparent;position:relative;isolation:isolate}
+.avatar-portrait {display:flex;align-items:center;justify-content:center;position:absolute;inset:0;border-radius:50%;overflow:hidden;background:#7e9295;color:white;border:1px solid var(--avatar-border,transparent)}
+.avatar-portrait>img {width:100%;height:100%;object-fit:cover}
+.avatar .avatar-frame-art {position:absolute;inset:-12.5%;width:125%;height:125%;object-fit:contain;z-index:2;pointer-events:none}
+.native-chat .message-body {max-width:calc(100% - 60px);min-width:0}
+.native-chat .message-author {display:flex;align-items:center;gap:5px;margin-bottom:4px;padding:0 10px;min-height:17px;max-width:100%}
+.native-nickname {display:inline-flex;align-items:center;gap:4px;max-width:100%;min-width:0;vertical-align:middle}
+.native-nickname .nickname-text {font-size:12px;font-weight:400;line-height:1.45;white-space:pre;overflow:hidden;text-overflow:ellipsis;min-width:0;letter-spacing:0}
+.native-chat .nickname-text {text-shadow:0 1px 1px #0004}
+.native-chat .nickname-text[style*="gradient"] {text-shadow:none}
+.native-nickname .level-badge {width:auto;height:20px;max-width:28px;object-fit:contain}
+.native-nickname .plus-badge {height:13px;width:auto;max-width:38px;object-fit:contain}
+.native-nickname .profile-badge {height:17px;width:17px;object-fit:contain}
+.profile-badge-emoji {font-size:14px}
+.verified-badge {color:#00d7bf;font-size:12px}
+.native-chat .message-author time {font-size:9px;color:#fff9;white-space:nowrap;text-shadow:0 1px 2px #0008}
+.native-chat .message-bubble {background:#fff;border:0;border-radius:14px;padding:10px 12px;position:relative;color:#222;margin:0 4px;min-height:34px}
+.native-chat .message-bubble:before {content:"";position:absolute;left:-4px;top:7px;border-style:solid;border-width:0 8px 8px 0;border-color:transparent #fff transparent transparent}
+.native-chat .message-bubble p {font-size:15px;line-height:1.35;white-space:pre-wrap;overflow-wrap:anywhere;letter-spacing:0}
+.native-chat .message-bubble .native-text p {margin:0}
+.native-chat .message.own {flex-direction:row-reverse}
+.native-chat .message.own .message-bubble {background:#fff;border:0;border-radius:14px;padding:10px 14px;color:#222}
+.native-chat .message.own .message-bubble:before {left:auto;right:-4px;transform:scaleX(-1)}
+.native-chat .message.own .message-author {justify-content:flex-end}
+.native-chat .message.own .native-nickname {flex-direction:row-reverse}
+.native-chat .message.grouped {margin-top:0;padding-top:0}
+.native-chat .message.grouped .message-bubble {border-radius:14px}
+.native-chat .message-delivery {display:none}
+.native-chat .message-reply {width:18px;height:24px;position:absolute;right:0;bottom:8px;color:white}
+.native-chat .message.own .message-reply {right:auto;left:0}
+.native-chat .message-image {max-width:100%;max-height:280px;border-radius:7px}
+.native-chat .message-bubble:has(.message-image) {padding:3px}
+.native-chat .message-body:has(.voice-player) {width:286px}
+.native-chat .voice-player {width:252px;gap:8px;--accent:#00ce7d;--accent-text:white;--muted:#888;--text:#222;--line:#ddd}
+.native-chat .voice-label,.native-chat .voice-time {font-size:10px}
+.native-chat .message-bubble blockquote {border-left:3px solid #00ce7d;background:#00000008;color:#666;font-size:12px;padding:5px 8px;margin:0 0 6px}
+.native-chat .message-bubble.transparent-bubble {background:none!important;box-shadow:none;border:0;padding:0!important;color:white}
+.native-chat .message-bubble.transparent-bubble:before,.native-chat .native-decorated-bubble:before {display:none}
+.message-sticker {display:block;width:auto;height:auto;max-width:180px;max-height:180px;object-fit:contain}
+.message-sticker-emoji {display:block;font-size:64px;line-height:1.2;padding:3px 8px}
+.sticker-unavailable {font-size:12px;color:#fff9}
+.native-chat .native-decorated-bubble {background:transparent!important;border-radius:0!important;max-width:100%}
+.bubble-art {position:absolute;inset:0;pointer-events:none;border:0 solid transparent;border-image-repeat:stretch;z-index:0}
+.bubble-content {position:relative;z-index:1;min-width:0}
+.bubble-slot {position:absolute;z-index:2;max-width:65px;max-height:65px;object-fit:contain;pointer-events:none}
+.bubble-slot.align-1 {left:var(--slot-x);top:var(--slot-y)}
+.bubble-slot.align-2 {right:var(--slot-x);top:var(--slot-y)}
+.bubble-slot.align-3 {left:var(--slot-x);bottom:var(--slot-y)}
+.bubble-slot.align-4 {right:var(--slot-x);bottom:var(--slot-y)}
+.native-chat .chat-system-event {color:#fff;font-size:11px;padding:4px 12px;margin:5px 0;border:0;background:transparent;text-shadow:0 1px 3px #0008;gap:5px}
+.native-chat .chat-system-event time,.native-chat .system-event-icon {display:none}
+.native-chat .chat-system-event.call-start {color:#fff}
+.native-chat .chat-system-event button {color:white;border-color:#fff6}
+.native-chat .load-older {background:#0003;border:0;color:white;border-radius:15px;font-size:11px;margin-bottom:12px}
+.native-chat .message-loading,.native-chat .empty-thread {color:white}
+.native-chat .active-call-banner {padding:7px 9px;gap:6px;color:white;border:0;background:#0005;backdrop-filter:blur(8px)}
+.native-chat .active-call-icon {background:#ffffff20;color:white;width:30px;height:30px;border-radius:50%}
+.native-chat .active-call-description strong {font-size:12px}
+.native-chat .active-call-description>span {font-size:10px;color:#fffc;line-height:1.4;margin-top:3px}
+.native-chat .active-call-avatars {display:none}
+.native-chat .active-call-banner .button {padding:6px 8px;min-height:29px;background:#ffffff24;color:white;border:0;font-size:10px}
+.native-chat .active-call-banner .icon-button {color:white;width:26px}
+.native-chat .composer-area {padding:0;flex-shrink:0;color:white;background:#ffffff38;backdrop-filter:blur(20px);border:0}
+.native-chat .composer {padding:5px 6px;gap:4px;border:0;border-radius:0;background:transparent;min-height:54px;align-items:center}
+.native-chat .composer>.icon-button {display:inline-flex;height:34px;width:34px;border-radius:0;color:white}
+.native-chat .composer .apk-icon {height:26px;width:26px}
+.native-chat .composer textarea {background:#ffffff26;border:0;border-radius:20px;min-height:34px;max-height:100px;padding:8px 12px;font-size:14px;color:#fff;resize:none;line-height:18px}
+.native-chat .composer textarea::placeholder {color:#ffffffb2}
+.native-chat .composer-call-button {width:32px;height:34px;background:none;border:0;border-radius:0;color:white}
+.native-chat .composer-call-button.is-speaking {background:#00ce7d;border-radius:50%}
+.native-chat .mic-disabled {opacity:.55}
+.native-chat .composer-call-button.is-muted:after {content:"";position:absolute;width:24px;height:2px;background:#ff6262;transform:rotate(-45deg)}
+.native-chat .send-button {height:36px;width:34px;border:0;border-radius:0;background:none;color:white}
+.native-chat .send-button .apk-icon {width:29px;height:29px}
+.native-chat .composer-hint {display:none}
+.native-chat .reply-preview,.native-chat .attachment-preview {background:#0004;color:white;border:0;border-radius:0;font-size:12px}
+.native-chat .reply-preview b,.native-chat .reply-preview p,.native-chat .reply-preview>svg {color:white}
+.native-input-options {display:flex;padding:14px 12px;background:#0008;backdrop-filter:blur(15px);justify-content:space-around;gap:8px;color:white}
+.native-input-options>button {display:flex;flex-direction:column;align-items:center;gap:8px;font-size:11px;min-width:45px}
+.native-input-options .apk-icon {width:28px;height:28px}
+.native-sticker-picker {height:280px;flex-shrink:0;background:#fff;color:#333;display:flex;flex-direction:column;overflow:hidden}
+.sticker-picker-heading {display:flex;align-items:center;gap:8px;height:36px;padding:0 12px;border-bottom:1px solid #eee;flex-shrink:0}
+.sticker-picker-heading strong {font-size:13px;font-weight:500}
+.sticker-picker-heading select {font-size:11px;border:0;background:transparent;color:#777;margin-left:auto;max-width:180px}
+.sticker-picker-heading>button {font-size:23px;color:#777;padding:0 3px}
+.sticker-pack-tabs {display:flex;gap:1px;padding:2px 5px;background:#f5f5f5;overflow-x:auto;flex-shrink:0}
+.sticker-pack-tabs>button {width:42px;height:38px;flex-shrink:0;display:grid;place-items:center;padding:4px;border-bottom:2px solid transparent}
+.sticker-pack-tabs>button.selected {border-color:#00ce7d;background:#e5f7f2}
+.sticker-pack-tabs img {width:30px;height:30px;object-fit:contain}
+.emoji-grid {display:grid;grid-template-columns:repeat(6,1fr);overflow-y:auto;padding:6px;min-height:0}
+.emoji-grid button {font-size:27px;padding:5px;line-height:1.3}
+.sticker-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow-y:auto;padding:5px 8px;gap:7px}
+.sticker-grid button {padding:3px;min-height:65px;display:grid;place-items:center}
+.sticker-grid img {max-width:100%;width:76px;height:76px;object-fit:contain}
+.sticker-status,.sticker-pack-name {padding:8px 12px;font-size:11px;color:#888}
+.sticker-error {padding:7px 12px;font-size:11px;color:#c33}
+.sticker-error>button {text-decoration:underline;margin-left:8px}
+.workspace .native-chat .call-panel:not(.is-minimized) {position:absolute;inset:0;width:100%;height:100%;z-index:8;background:#20252bf5;color:white;border:0}
+.native-chat .call-panel {--panel:#20252b;--panel-2:#30363f;--panel-3:#3b424b;--line:#444b55;--text:#fff;--muted:#b2bac2;--accent-soft:#24483f;--accent:#00ce7d;--accent-text:white}
+.workspace .detail-sidebar {position:absolute;right:0;top:0;bottom:0;z-index:30;width:300px;box-shadow:-8px 0 28px #0003;border:0}
+.workspace .detail-profile>.avatar {border-radius:50%}
+.workspace .member-row {font-size:12px}
+.workspace .member-row>.avatar {border-radius:50%;width:36px;height:36px}
+.workspace .modal-scrim {color:var(--text)}
+.workspace .modal {border-radius:4px}
+.workspace .modal .button {border-radius:4px}
+.workspace .modal h2 {font-size:22px}
+.workspace .welcome-space {background:#4c515d;color:white}
+.workspace .welcome-art,.workspace .welcome-pills,.workspace .welcome-space>.eyebrow {display:none}
+.workspace .welcome-space h1 {font-size:24px}
+.workspace .welcome-space>p {color:#fffb;font-size:14px}
+@media(max-width:900px) and (min-width:761px) {
+  .workspace .chat-sidebar {width:250px}
+  .workspace .native-chat {margin:12px auto;max-width:calc(100vw - 330px);height:calc(100dvh - 24px)}
+}
+@media(max-width:760px) {
+  .workspace .server-rail {width:59px}
+  .workspace .chat-sidebar {width:calc(100% - 59px)}
+  .workspace .native-chat {width:100%;max-width:100%;height:100dvh;flex:1;margin:0;border-radius:0;box-shadow:none}
+  .workspace.mobile-list .native-chat {display:none}
+  .workspace.mobile-thread .chat-sidebar,.workspace.mobile-thread .server-rail {display:none}
+  .native-chat .chat-header-title h2 {max-width:none}
+  .native-chat .message-reply {display:none}
+  .native-chat .message-body {max-width:calc(100% - 56px)}
+  .workspace .detail-sidebar {width:100%;max-width:414px}
+}
+@media(prefers-reduced-motion:reduce) { .workspace * {scroll-behavior:auto!important;transition:none!important} }
+.native-chat .native-time{display:flex;justify-content:center;padding:22px 48px 4px;color:#f2f2f2;font-size:13px}.native-time time{padding:1px 4px;background:#0003;border-radius:3px}
+.native-chat .voice-play{background:transparent}.native-chat .voice-play .apk-icon{width:31px;height:31px}
+
+.native-brand-icon{width:40px;height:40px;border-radius:12px;object-fit:contain}
+.native-brand-wordmark{width:146px;height:41px;object-fit:contain}
+.native-login-page{min-height:100dvh;display:flex;justify-content:center;align-items:center;background:#25272d;font-family:Roboto,Arial,sans-serif;color:#fff;--accent:#00ce7d;--line:#ffffff50;--text:#fff;--danger:#ff9292;color-scheme:dark}
+.native-login-phone{width:414px;max-width:100%;height:min(896px,calc(100dvh - 32px));min-height:540px;background:#231075;position:relative;display:flex;flex-direction:column}
+.native-login-toolbar{height:56px;padding:0 24px;display:flex;align-items:center}
+.native-login-toolbar h1{font-size:20px;font-weight:500;letter-spacing:0}
+.native-login-logo{display:flex;justify-content:center;padding:36px 0}
+.native-login-form{padding:18px 24px 32px}
+.native-login-form>label{display:block;font-size:12px;color:#ffffffb0;margin:0 0 4px}
+.native-login-form>input,.native-password-field{width:100%;background:transparent;border:0;border-bottom:1px solid #fff7;border-radius:0;height:42px;font-size:16px;color:white;margin-bottom:20px}
+.native-login-form>input{padding:6px 0}
+.native-login-form input::placeholder{color:#fff9}
+.native-login-form input:focus{outline:0;border-color:#00ce7d}
+.native-password-field{display:flex;align-items:center;margin:0}
+.native-password-field input{width:100%;min-width:0;background:transparent;border:0;border-radius:0;padding:6px 0;font-size:16px;color:white;outline:0}
+.native-password-field:focus-within{border-color:#00ce7d}
+.native-password-field .icon-button{color:#fffc}
+.native-login-submit{width:100%;height:52px;display:grid;place-items:center;background:#fff;color:#222;border-radius:26px;margin-top:28px;font-size:16px;font-weight:700}
+.native-login-submit:disabled{opacity:.35}
+.native-login-privacy{text-align:center;font-size:11px;line-height:1.6;color:#fff9;margin-top:20px}
+.native-login-footer{text-align:center;font-size:11px;line-height:1.8;color:#fff7;padding:24px;margin-top:auto}
+@media(max-width:760px){.native-login-phone{width:100%;height:100dvh;min-height:540px}.native-login-page{background:#231075}}
+
+.workspace .open-chat-link-button{background:#00ce7d;border-radius:50%;width:28px;height:28px}.open-chat-link-button .apk-icon{width:20px;height:20px}.chat-link-modal label{display:block;font-size:12px;margin-bottom:8px}.chat-link-modal input{display:block;width:100%;padding:11px;font-size:14px;min-width:0}.chat-link-modal form>.button{width:100%;margin-top:18px}
+
+/* APK fragment_voice_chat + SRLiveUserLayout + VoicePresenterLayout.
+   The working RTC/audio component remains mounted; these are presentation-only elements. */
+.native-call-header{flex-shrink:0;container-type:inline-size;color:#fff;margin:5px 5px 10px;position:relative}
+.native-live-users{height:64px;display:flex;align-items:center;gap:0;min-width:0;overflow:visible}
+.native-call-person{position:relative;display:flex;flex-direction:column;align-items:center;min-width:0;flex-shrink:0}
+.native-call-portrait{position:relative;aspect-ratio:1}
+.native-call-person.host{width:64px;height:64px;margin-right:12px;justify-content:center}
+.native-call-person.host .native-call-portrait{width:64px}
+.native-call-person.audience .native-call-portrait{width:34px}
+.native-call-header .native-avatar{width:100%;height:100%;border-radius:50%}
+.native-call-header .native-avatar .avatar-portrait{inset:11%;border:1px solid #fff}
+.native-call-header .native-avatar .avatar-frame-art{inset:0;width:100%;height:100%}
+.native-host-label{position:absolute;bottom:1px;left:50%;transform:translateX(-50%);background:#fff;color:#000;font-size:8px;line-height:12px;padding:0 6px;border-radius:2px;white-space:nowrap;z-index:4}
+.native-call-count{width:34px;flex-shrink:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;height:44px;font-size:14px;color:white;text-shadow:0 1px 3px #0008}
+.native-call-count>i{display:block;width:8px;height:8px;border-radius:50%;background:#00ff00}
+.native-call-audience{display:flex;align-items:center;gap:8px;height:44px;padding:5px 3px;flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.native-call-audience::-webkit-scrollbar{display:none}
+.native-call-audience>[role=listitem]{flex-shrink:0}
+.native-call-more{align-self:center;color:white;letter-spacing:1px;padding:5px 3px;min-width:22px;font-size:12px}
+.native-speaking-ring{position:absolute;inset:0;border:2px solid #98ff27;border-radius:50%;box-shadow:0 0 5px #98ff2770;pointer-events:none;z-index:3}
+.native-call-person.is-speaking .avatar-portrait{border-color:#98ff27!important}
+.native-voice-presenters{display:grid;grid-template-columns:repeat(3,31.6%);column-gap:2.6%;grid-auto-rows:calc((100cqw - 20px)*.316*.85);padding:10px 10px 0;background:#0003;border-radius:6px}
+.native-voice-presenters>[role=listitem]{min-width:0}
+.native-call-person.presenter{width:100%;padding-top:2%;min-width:0}
+.native-call-person.presenter .native-call-portrait{width:55%;flex-shrink:0}
+.native-call-name{display:block;width:100%;padding:0 6px 0 3px;font-size:11px;text-align:center;height:20px;line-height:20px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 3px #0008}
+.native-call-status{display:flex;align-items:center;gap:6px;font-size:10px;line-height:1.4;background:#0005;padding:6px 8px;border-radius:5px}
+.native-call-status>span{min-width:0;flex:1}
+.native-call-status>button{flex-shrink:0;border:1px solid #fff5;border-radius:4px;color:white;padding:4px 5px;font-size:10px}
+.native-live-badge{display:inline-flex;align-items:center;justify-content:center;height:19px;background:#5ed700;color:white;border-radius:5px;padding:2px 6px;font-size:10px;font-weight:700;white-space:nowrap}
+.native-chat:has(.native-call-header) .native-back{display:none}
+.native-chat:has(.native-call-header) .chat-header{padding-left:7px;height:52px}
+.native-chat .native-close-chat{width:27px}
+.native-chat .native-close-chat .apk-icon{width:22px;height:22px}
+.native-chat .composer-call-button.native-join-call{display:flex;gap:5px;justify-content:center;align-items:center;min-width:88px;width:auto;padding:0 10px;height:38px;border-radius:22px;background:#5ed700;color:white;font-size:13px;font-weight:700}
+.native-chat .composer-call-button.native-join-call .apk-icon{width:24px;height:24px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

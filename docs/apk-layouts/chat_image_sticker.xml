@@ -1,0 +1,4 @@
+<com.narvii.widget.ChatStickerView xmlns:narvii="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android" android:id="@id/chat_sticker" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="12.000000dip" android:layout_marginRight="12.000000dip">
+  <com.narvii.widget.NVImageView android:id="@id/image" android:layout_width="0.000000px" android:layout_height="0.000000px"/>
+  <com.narvii.chat.ChatFlexSizeImageView android:id="@id/placeholder" android:layout_width="@dimen/sticker_min_img_width" android:layout_height="@dimen/sticker_min_img_height" narvii:defaultDrawable="@color/chat_bubble_image_placeholder_bg" narvii:estimatedHeight="@dimen/sticker_min_img_width" narvii:estimatedWidth="@dimen/sticker_min_img_height"/>
+</com.narvii.widget.ChatStickerView>

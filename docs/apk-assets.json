@@ -1,0 +1,614 @@
+[
+  {
+    "apk": "base.apk",
+    "path": "res/drawable-xxhdpi/ic_chat_tip_bg.9.png",
+    "file": "ic_chat_tip_bg.9.png",
+    "sha256": "cc4c049eadae5c354cff82442c23e76bf65ef3eadc9b44f7f477228acc5a3e5e"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/amino_plus_badge_inactive_wide.png",
+    "file": "amino_plus_badge_inactive_wide.png",
+    "sha256": "dea896d1fc203280c0a87b8307d0134ae231599ce05ac9c7ebe8a31ed48c3a48"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/amino_plus_badge_inactive_wide_dark_theme.png",
+    "file": "amino_plus_badge_inactive_wide_dark_theme.png",
+    "sha256": "0bd658045d28f5fe7fe27ec0b1dd365d0f48318eb0d3044a7046cbe5c7d9f264"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/amino_plus_badge_wide.png",
+    "file": "amino_plus_badge_wide.png",
+    "sha256": "d6f5f026196e52acabb2160ad98c9a11c190fd125756e58f4d813a042c6fd0db"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/compose_level_limit.png",
+    "file": "compose_level_limit.png",
+    "sha256": "7e4bdcca57790739b7f71c06b3eb9ec4ff90131efa88d1d8e95a466476d10d52"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_action_pause.png",
+    "file": "ic_action_pause.png",
+    "sha256": "a12096ecad310a822c877d3df67be4879874db62a5502d5ee242e3d9680af856"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_action_play.png",
+    "file": "ic_action_play.png",
+    "sha256": "123483180743c635f40fd6c46aff45928c617fab0a9971e73d6349e81883d403"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_action_sheet_checked.png",
+    "file": "ic_action_sheet_checked.png",
+    "sha256": "a94adbbbfc109a85df49be698a356c40c299503fc352588f14dd2634b854eee7"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_actionbar_check.png",
+    "file": "ic_actionbar_check.png",
+    "sha256": "2429204dca4609d64215695180a1109d11240cf7a50887f842827517c8baf8df"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_actionbar_close.png",
+    "file": "ic_actionbar_close.png",
+    "sha256": "1c0685297d82ed2fd499227d31a4f1d0c9b7976e0e3676a4d610243d29851958"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_amino_plus.png",
+    "file": "ic_amino_plus.png",
+    "sha256": "9cf49aebc13f06b6ce19c324b89dc52fe7bf38de3fdb8eb4b391b1edc2e25d8c"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_amino_plus_badge_mini.png",
+    "file": "ic_amino_plus_badge_mini.png",
+    "sha256": "05036ac7413c18e32ab5a4ae9c1728d36c0c5a6c202c900dab303588e15be2ae"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_amino_plus_diamond.png",
+    "file": "ic_amino_plus_diamond.png",
+    "sha256": "67739024b32c2ac97d859cf1a40be1e693ca164d5d684530f0655996a5935981"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_amino_plus_grey.png",
+    "file": "ic_amino_plus_grey.png",
+    "sha256": "46661bbc8de10dd0ed937a6314631e530df38ac11eb7f571c1e37a681d39815d"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_amino_plus_mini.png",
+    "file": "ic_amino_plus_mini.png",
+    "sha256": "0739edcb015994921b0bd4a1de74a1050470c4d2cfa0e9cb84e33208288d1b78"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_amino_plus_mini_lock.png",
+    "file": "ic_amino_plus_mini_lock.png",
+    "sha256": "8bad0cb109819d7e7e1a5b67fef636da60cc495ef3ec82b073c276a0d866fc8a"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_amino_plus_mini_lock_coins.png",
+    "file": "ic_amino_plus_mini_lock_coins.png",
+    "sha256": "427d358b06e9142feada169635a51d963b8e3aba8f204f4e85168342ef79bb7e"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_amino_plus_mini_new.png",
+    "file": "ic_amino_plus_mini_new.png",
+    "sha256": "0739edcb015994921b0bd4a1de74a1050470c4d2cfa0e9cb84e33208288d1b78"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_amino_plus_text_icon.png",
+    "file": "ic_amino_plus_text_icon.png",
+    "sha256": "1f40e67ee2d51d6e47c6a59db61e9e103281151dfeaf33f69577e6be7602d0be"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_back.png",
+    "file": "ic_back.png",
+    "sha256": "e4617a57392561234431c49c8e42135b15793a0b38599744b81666112fc7fc49"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_back_cross.png",
+    "file": "ic_back_cross.png",
+    "sha256": "5597b0cc922b47f1e72fbe4e021ebac56928636603841a60ed951bad69f66200"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_back_gold.png",
+    "file": "ic_back_gold.png",
+    "sha256": "17154a69d44d35bb4a28441c312fb1acb36d67c4f56a39fccbf973e31b13cb31"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_back_no_shadow.png",
+    "file": "ic_back_no_shadow.png",
+    "sha256": "0375118e75503552b26731a95c1ce81d079ff28b910204534e9fd3a871086c88"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_announcement.png",
+    "file": "ic_chat_announcement.png",
+    "sha256": "9b255b5edbf956e4da18da80862550a5405812c450ad4f5cc51476bad74f92dd"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_background_user_upload.png",
+    "file": "ic_chat_background_user_upload.png",
+    "sha256": "6065e953adb2fb65e25a26bef0af02119398af25c465032241af0d6f52c610ac"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_bottom_send.png",
+    "file": "ic_chat_bottom_send.png",
+    "sha256": "bff38a04ecf9ad4d3377b9ad95c2c1c8eab62ded6cd1f6f8a4c836eb6ff82753"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_go_live.png",
+    "file": "ic_chat_go_live.png",
+    "sha256": "43f86474e03ba169c848d84c765e906275cdec34390c37acd6c8ec190a06fb47"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_input_end_button.png",
+    "file": "ic_chat_input_end_button.png",
+    "sha256": "378d4586c05528d575aa3e3693315743c676d50f89b0ee60c92ab1acce73fd44"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_input_keyboard.png",
+    "file": "ic_chat_input_keyboard.png",
+    "sha256": "1016cb00595e9ddc13b553bf041cfe8164641dfb6c3a843146ca57406dfa0fcf"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_input_menu_button.png",
+    "file": "ic_chat_input_menu_button.png",
+    "sha256": "2aa8f34493df324f665aef7e4431e36bbf7277273d171b308917b1d69a7bc0f8"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_input_menu_speaker.png",
+    "file": "ic_chat_input_menu_speaker.png",
+    "sha256": "b119df838f9a38b890d6b414a7e658004c3df5fd5ad596e2f0c2b050fe976fe5"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_input_menu_speaker_checked.png",
+    "file": "ic_chat_input_menu_speaker_checked.png",
+    "sha256": "dbd2fafc205c608601a41532cc2be3b318677fa9420685998234e60484047075"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_input_plus_no_circle.png",
+    "file": "ic_chat_input_plus_no_circle.png",
+    "sha256": "d01f141f4845c7730a62d6eda0300ffb2c023768aa828544cd545d6694426ead"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_input_request_button.png",
+    "file": "ic_chat_input_request_button.png",
+    "sha256": "09e50b5f2739736d6530e1ebe3d4f717a57b9b9e4c2fa5149c68bf0aa11bea0a"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_input_sticker_button.png",
+    "file": "ic_chat_input_sticker_button.png",
+    "sha256": "2537a0ddd87569868ebe4d8e2f0882cfa892716abb1a94fcc36c7ed4236175ec"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_input_tip.png",
+    "file": "ic_chat_input_tip.png",
+    "sha256": "182c00c679505bde1bf2d7ff9dfaeedd26643a12247918c69098a10c2313e472"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_input_voice.png",
+    "file": "ic_chat_input_voice.png",
+    "sha256": "4d0466e6306277be401b5e75f9e4ea8b2bf5dbd3ee4667771d0408bd77491a8b"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_invite_message_icon.png",
+    "file": "ic_chat_invite_message_icon.png",
+    "sha256": "4d9d839d405fb558b1cc0a17f84a4ebd5d73229b883fd8673ddcab461ebd4a2f"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_permission.png",
+    "file": "ic_chat_permission.png",
+    "sha256": "74d06f35d5522834abf44d1c789ba7079574c4b51b2c4772d660f1f9782f6837"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_permission_setting.png",
+    "file": "ic_chat_permission_setting.png",
+    "sha256": "f882f5a45c0e5eca3683350dc68aa2381183d03ba3d325c8d532b7c9cf02d3b6"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_search.png",
+    "file": "ic_chat_search.png",
+    "sha256": "18ad542ea84bf32ea4a5e4984bb657808289cdeb278b0d0705ba23b3d9b70fbf"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_search_clear.png",
+    "file": "ic_chat_search_clear.png",
+    "sha256": "5f124e275ae7c7900713f561054a0a1301e42f724d97ac9e7b44109dd6326fb5"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_setting.png",
+    "file": "ic_chat_setting.png",
+    "sha256": "2309f70963b94520f480563eda0b9daef00aeb1aba01c25542e50d1989732774"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_to_new_member.png",
+    "file": "ic_chat_to_new_member.png",
+    "sha256": "6c49fec6867c5096afa5156790ba8d92ab3389e6c5740cac98239fc3f34e411a"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_chat_welcome_message_indicator.png",
+    "file": "ic_chat_welcome_message_indicator.png",
+    "sha256": "96ac07f51f97b205ee568c4ad3ef6d4cd1634e8a456caf74ea6e9cdafda24a0d"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_monetization_store_chat_bubble.png",
+    "file": "ic_monetization_store_chat_bubble.png",
+    "sha256": "1b974cd3271c1509c06f6458b0ab2ac1d5650a4dec7313254807621b5fee34c3"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_more_bubble_indicator.png",
+    "file": "ic_more_bubble_indicator.png",
+    "sha256": "29183c9229d3997931a95005a4dc01e9ad214ba921c3445c641315bf0128782f"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_more_online_bar.png",
+    "file": "ic_more_online_bar.png",
+    "sha256": "60f50abaa30707cbecf451c7b10a021885e78145d9a07e81fd3b8235da422d83"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_more_story.png",
+    "file": "ic_more_story.png",
+    "sha256": "bcbd02bfef587af30d31ae23274a383eae0c069b3164dd94ca54fe0a42104136"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_quiz_ranking.png",
+    "file": "ic_quiz_ranking.png",
+    "sha256": "9ae4f2888c92899d1fd4b69886cbf122b6fa096585d102e94f47c9583cac9517"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_quiz_ranking_dark.png",
+    "file": "ic_quiz_ranking_dark.png",
+    "sha256": "1b3e20c1d9641bd8db590a72c895a23003907aaac34c7697de26e539f075fb5a"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_security_level_danger.png",
+    "file": "ic_security_level_danger.png",
+    "sha256": "a87153813c2008fdffc9ac2d1e9c1db616169b680e2ce7c5a4719d98c7ea44c4"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_security_level_safe.png",
+    "file": "ic_security_level_safe.png",
+    "sha256": "b5a71b2ad3a7c1b2129401d575dfd78b268850799cf7a73469411a3d9ea75f31"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl1.png",
+    "file": "ranking_badge_large_lvl1.png",
+    "sha256": "4a107502fbd8caf8d8d92ae5af7a6f6919b91f7393a2c57c96326fb3ea67bab0"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl10.png",
+    "file": "ranking_badge_large_lvl10.png",
+    "sha256": "7fe59f374ac886305244a503e87ad8e3f042890c1b9f7eae9ce1808220d6e0a6"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl11.png",
+    "file": "ranking_badge_large_lvl11.png",
+    "sha256": "15df8afefb44d9c02b2e44367fbd91bfcec484f8390bc765eb4806fad437e6bb"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl12.png",
+    "file": "ranking_badge_large_lvl12.png",
+    "sha256": "618630bbd61e563092f519da9c347d68a2771feabd8fa85aa6a2e569e4c57e77"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl13.png",
+    "file": "ranking_badge_large_lvl13.png",
+    "sha256": "f3c48bce0cadff0018e130c8b999ed6df1fc9ecffcd5e5ad778158c2f551df14"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl14.png",
+    "file": "ranking_badge_large_lvl14.png",
+    "sha256": "39f16a05cf57584c64abeb060edc3956fe9b5f188265030581a4101c8984f80e"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl15.png",
+    "file": "ranking_badge_large_lvl15.png",
+    "sha256": "4d305e529250b6cc06d3a8e03a78fac63125396e63b50a4be33a33a8975549f7"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl16.png",
+    "file": "ranking_badge_large_lvl16.png",
+    "sha256": "b90de3dd28a54f3b439adca2fcdbd99c02ad32597a4fbddbb119da701c003158"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl17.png",
+    "file": "ranking_badge_large_lvl17.png",
+    "sha256": "77749105f0e644cc059decbd9f1d2a1ebcd5b3bd387649bfab739c8b26bcf329"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl18.png",
+    "file": "ranking_badge_large_lvl18.png",
+    "sha256": "359752c087d306e79e1431bf46865338a37fa93f352acad94026090aa69f17c0"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl19.png",
+    "file": "ranking_badge_large_lvl19.png",
+    "sha256": "2010b42cc9ff81dcdbe378a842393139909b5a125a66236c9ec4fa52a29e7d87"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl2.png",
+    "file": "ranking_badge_large_lvl2.png",
+    "sha256": "7147c473c5cc1e104018781035398340c658ff52a25f39b10b41cc941ac00172"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl20.png",
+    "file": "ranking_badge_large_lvl20.png",
+    "sha256": "ffbcc3e61cfd32a625ede9aa02123b3fd3c02d41a92adfb269212fd88789d8e3"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl3.png",
+    "file": "ranking_badge_large_lvl3.png",
+    "sha256": "0f8e610cc9668688788e290d4f13c37dcf89bba84b95d84061450c26233c7d38"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl4.png",
+    "file": "ranking_badge_large_lvl4.png",
+    "sha256": "96e6523b8368bfbf92b9a198b3a16066ab5ad24b87079a59cd5bfe77026960b4"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl5.png",
+    "file": "ranking_badge_large_lvl5.png",
+    "sha256": "c01040eb327143d057d8ff42120fe107170baba777069b70b1a70839998872b6"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl6.png",
+    "file": "ranking_badge_large_lvl6.png",
+    "sha256": "af0ad210dc5189bd6f4cf27fd29b2b43cb2a577cefb8a4cee0aa0d22ded3a261"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl7.png",
+    "file": "ranking_badge_large_lvl7.png",
+    "sha256": "fec582089a8a5782553581748a7ab45e5b1debd6ce3b03d83dff472cc16cbaef"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl8.png",
+    "file": "ranking_badge_large_lvl8.png",
+    "sha256": "c0cf480b0d35ff10ddea1399c7e5b2cbe59e2341e0e2668fc1c792aa68f58e97"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_large_lvl9.png",
+    "file": "ranking_badge_large_lvl9.png",
+    "sha256": "ea21d5a51562adf60312009da17a1de2807052e1f6b260344b26b1b1a0840d06"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl1.png",
+    "file": "ranking_badge_small_lvl1.png",
+    "sha256": "2a5bd4acdc47ac912b0e431c85f8b0eefa68fa4e8a5cc9b0f712daaa0e9f31c8"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl10.png",
+    "file": "ranking_badge_small_lvl10.png",
+    "sha256": "e2b037087dee5cf61c7b81e8203e2acbb533ab53dc05643bb26bf471a7e5fdad"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl11.png",
+    "file": "ranking_badge_small_lvl11.png",
+    "sha256": "fad45a29d571103e415cd0fded715635ca0f972234ad59c664e33872ce63544e"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl12.png",
+    "file": "ranking_badge_small_lvl12.png",
+    "sha256": "1d9edea6edb39d45d7dc29b542990a2276fc30b8e348da009bd2ee958cbb7aaf"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl13.png",
+    "file": "ranking_badge_small_lvl13.png",
+    "sha256": "2e7d04e9949463c64fba64157dc8e9d4d85720aabe03c8e4e50e3a831b66cde9"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl14.png",
+    "file": "ranking_badge_small_lvl14.png",
+    "sha256": "e414867c91d2e23a69c8523cec8de4dd8bd034623bfcbb6c429cbe42207e40a6"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl15.png",
+    "file": "ranking_badge_small_lvl15.png",
+    "sha256": "233c7bdf7a571b10c2eb8b0e51334e74b62fe6958e6917c170f745f0226a5a60"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl16.png",
+    "file": "ranking_badge_small_lvl16.png",
+    "sha256": "0d32966b20f22d98c511fbce36c74f6a06373e207a2592b6f9f556ca1ea1292a"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl17.png",
+    "file": "ranking_badge_small_lvl17.png",
+    "sha256": "c7ed89729b786a5c9d090809900919e45586e1d6971608c9acb64d87af6dc29b"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl18.png",
+    "file": "ranking_badge_small_lvl18.png",
+    "sha256": "7dfe0a0e4bd5ac58fa6f2879b9072e2d852b77762dc94505a7be49f38e3095a5"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl19.png",
+    "file": "ranking_badge_small_lvl19.png",
+    "sha256": "003aab846f19422c15b6ab7e19493fad9c79fec365759a70e15e19ebe8aef3e3"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl2.png",
+    "file": "ranking_badge_small_lvl2.png",
+    "sha256": "7cac34144e9f3710a55f2a6b12d96e8dae723ebee810a16683f9146670a81bed"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl20.png",
+    "file": "ranking_badge_small_lvl20.png",
+    "sha256": "bbdf1c9fc62d86a85788f4e0438b72142ffe04108766f5788e69fb1300a6dfb1"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl3.png",
+    "file": "ranking_badge_small_lvl3.png",
+    "sha256": "73e266a23102ecbefcfce97d8f9475fdac9927a6365dc7ce5ecfcda75ba2a010"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl4.png",
+    "file": "ranking_badge_small_lvl4.png",
+    "sha256": "451f4204544c0aa467af6707623edda10e251abd8a7142925316abd57317c881"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl5.png",
+    "file": "ranking_badge_small_lvl5.png",
+    "sha256": "80419dfa7bd9ec288976eb8fb2caa215e6e970bf09c9fdd0927537c7ea6ea441"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl6.png",
+    "file": "ranking_badge_small_lvl6.png",
+    "sha256": "173570bad180d79a487c574d9ec73ffd5bb08dea992573fe2c8ee226076df3b3"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl7.png",
+    "file": "ranking_badge_small_lvl7.png",
+    "sha256": "6f439c47154df8dc1f3e817bfef711fd7569316d3479855ce804d765a66b897b"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl8.png",
+    "file": "ranking_badge_small_lvl8.png",
+    "sha256": "4aa2f9106dd54c2f95c60da4ccb0ea486b05b77340b2c0e96da67926834af49a"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ranking_badge_small_lvl9.png",
+    "file": "ranking_badge_small_lvl9.png",
+    "sha256": "1667f1451dfc1525769a59e85c7654d4dce3aa7cabbdfca0fb78fac26fd2bb11"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/story_quiz_ranking_refresh.png",
+    "file": "story_quiz_ranking_refresh.png",
+    "sha256": "69af0585c14f6e3b63fa9c62558c54cb8dc57e1c9a0f8795014db1381635d065"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/account_login_amino_logo.png",
+    "file": "account_login_amino_logo.png",
+    "sha256": "c802cce896a9c8e3f54b34e5634f818251255a43d6e87527c7bc931318f01754"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/drawer_amino_logo.png",
+    "file": "drawer_amino_logo.png",
+    "sha256": "e35a8f4fe3366a38ba6b6202a19b9319cc443b056eb5a51a942b617026fc4b86"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_global_logo.png",
+    "file": "ic_global_logo.png",
+    "sha256": "5f764214f1f06db6840774001ca23564cc21c68e847cc56f6e8e77b678e70314"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_voice_message_pause.png",
+    "file": "ic_voice_message_pause.png",
+    "sha256": "9045544922cf6e92c54cd0a48bf575bdbe02b6d794f7fc944c2d4d67614ff293"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_voice_message_play.png",
+    "file": "ic_voice_message_play.png",
+    "sha256": "c7d2142b46c53be1c04e47fc165fd0ffd9cecbffee2c2a43d68b750cdf28d014"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_voice_muted.png",
+    "file": "ic_voice_muted.png",
+    "sha256": "cd7f591d4d8372e71cf55d7a3fd42fbc29fdfd1df052299dcad494727d705c56"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/online_category_screen_room.png",
+    "file": "online_category_screen_room.png",
+    "sha256": "7bcfef9d4be672547682c6012d3e8df11242c2e727e14314b68fbc67b25c3525"
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "path": "res/drawable-xhdpi/ic_rtc_join_audio.png",
+    "file": "ic_rtc_join_audio.png",
+    "sha256": "f3293d716966cce74341df5aae92831528f800b38b1920599ebfed99881baafb"
+  }
+]

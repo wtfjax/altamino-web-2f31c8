@@ -1,0 +1,5 @@
+<FrameLayout xmlns:narvii="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android" android:id="@id/chat_bg_root" android:layout_width="-1" android:layout_height="-1">
+  <com.narvii.widget.FullsizeImageView android:id="@id/chat_background" android:layout_width="-1" android:layout_height="-1" android:scaleType="6" narvii:imageType="chat-background"/>
+  <com.narvii.widget.BlurImageView android:id="@id/chat_blur_background" android:visibility="1" android:layout_width="-1" android:layout_height="-1" narvii:blurRadius="60.000000dip" narvii:lightenColor="#44FFFFFF"/>
+  <View android:background="#1A000000" android:layout_width="-1" android:layout_height="-1"/>
+</FrameLayout>

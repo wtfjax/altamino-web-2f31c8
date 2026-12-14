@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: altamino-api-2f31c8
+    runtime: docker
+    plan: free
+    numInstances: 1
+    healthCheckPath: /api/status
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: "10000"
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: PUBLIC_ORIGIN
+        value: https://altamino-web-2f31c8.vercel.app

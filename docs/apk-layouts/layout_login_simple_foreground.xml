@@ -1,0 +1,3 @@
+<com.github.mmin18.widget.FlexLayout xmlns:narvii="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android" android:id="@id/background_layout" android:layout_width="-1" android:layout_height="-1" android:layoutDirection="0">
+  <ImageView android:id="@id/ic_foreground" android:scaleType="6" narvii:layout_height="parent.width * 1.78" narvii:layout_width="parent.width"/>
+</com.github.mmin18.widget.FlexLayout>

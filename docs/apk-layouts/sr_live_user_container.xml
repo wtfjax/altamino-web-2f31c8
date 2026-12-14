@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="0x00000010" android:orientation="0" android:id="@id/live_user_container_root" android:clipChildren="false" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-1">
+  <View android:id="@id/gap_view" android:layout_width="2.000000dip" android:layout_height="2.000000dip"/>
+  <include android:id="@id/host_view" android:layout_width="-2" android:layout_height="-2" layout="@layout/sr_recycler_presenter_item"/>
+  <View android:id="@id/gap_view2" android:layout_width="12.000000dip" android:layout_height="12.000000dip"/>
+  <LinearLayout android:gravity="0x00000010" android:orientation="0" android:id="@id/live_user_recycler_container" android:background="@drawable/sr_live_user_container_bg" android:layout_width="-1" android:layout_height="-2">
+    <LinearLayout android:gravity="0x00000011" android:layout_gravity="0x00000010" android:orientation="1" android:id="@id/live_user_count_container" android:background="@drawable/sr_live_user_container_bg" android:layout_width="@dimen/live_user_count_container_width" android:layout_height="@dimen/sr_live_user_container_recycler_view_height">
+      <View android:background="@drawable/pure_green_oval" android:layout_width="8.000000dip" android:layout_height="8.000000dip"/>
+      <com.narvii.widget.AutoSizingTextView android:textSize="14.000000dip" android:textColor="#FFFFFFFF" android:gravity="0x00000011" android:id="@id/live_user_count" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="@dimen/sr_live_user_count_margin" android:autoSizeMinTextSize="8.000000dip" app:autoSizeTextMaxSize="14.000000dip"/>
+    </LinearLayout>
+    <com.narvii.chat.screenroom.widgets.SRLiveUserRecyclerView android:layout_gravity="0x00000011" android:id="@id/live_user_recycler" android:paddingTop="@dimen/sr_live_user_recycler_padding" android:clipChildren="false" android:clipToPadding="false" android:layout_width="-1" android:layout_height="@dimen/sr_live_user_container_recycler_view_height"/>
+  </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,27 @@
+{
+  "package": "com.altamino.amino.master",
+  "version": "3.4.33730",
+  "originalsModified": false,
+  "files": [
+    {
+      "name": "base.apk",
+      "bytes": 52892335,
+      "sha256": "d2c3273b95afd6567c9915c5041b2d5aabbc0e3aca010a17c4a3fe24775b7690"
+    },
+    {
+      "name": "split_config.arm64_v8a.apk",
+      "bytes": 48998792,
+      "sha256": "bf464167b0aab223ad0487b62814b1aee0821e05dbac4d149368b96bbdb52c35"
+    },
+    {
+      "name": "split_config.pt.apk",
+      "bytes": 307410,
+      "sha256": "7671d1dcf8b9acc18a8d69666ee3137073d1ae7c21c27a649882fc9b8badd541"
+    },
+    {
+      "name": "split_config.xxhdpi.apk",
+      "bytes": 6422197,
+      "sha256": "971b25e2c646dcd2fe10735ffefd7a4f96201f275bb88bbe6559620f4ece977b"
+    }
+  ]
+}
