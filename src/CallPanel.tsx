@@ -9,6 +9,7 @@ import { activeSpeakerIdentities } from './call-roster.js';
 import { connectWithIceFallback } from './rtc-connect.js';
 import { callTermination, matchesCallRoom } from './call-events.js';
 import { startRtcLifecycle, rtcDisconnectIssue } from './rtc-lifecycle.js';
+import { observeRtc } from './rtc-diagnostics.js';
 
 type Tile = { id: string; name: string; track?: PlayableTrack; local: boolean };
 
@@ -49,6 +50,7 @@ export default function CallPanel({ call, packet, onEnd, onNotice, onRequestPres
   const [camera, setCamera] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
+  const [diagnostic, setDiagnostic] = useState('');
   const [mediaIssue, setMediaIssue] = useState<ReturnType<typeof mediaFailure>>();
   const deviceAttempt = useRef<object | null>(null);
   const intentionalDisconnect = useRef(false);
@@ -88,6 +90,7 @@ export default function CallPanel({ call, packet, onEnd, onNotice, onRequestPres
     intentionalDisconnect.current = false;
     const room = call.provider === 'agora' ? new AgoraRoom(call) : new Room({ adaptiveStream: true, dynacast: true, singlePeerConnection: false, disconnectOnPageLeave: true });
     roomRef.current = room;
+    const monitor = room instanceof Room ? observeRtc(room, value => { if (!cancelled) setDiagnostic(value); }) : null;
     let lastSpeaking = '';
     const updateSpeaking = () => {
       if (cancelled) return;
@@ -147,6 +150,7 @@ export default function CallPanel({ call, packet, onEnd, onNotice, onRequestPres
       if (!cancelled && established && !intentionalDisconnect.current) {
         established = false;
         const issue = rtcDisconnectIssue(reason);
+        if (monitor) issue.message += ' [' + monitor.summary() + ']';
         setConnected(false); setMic(false); setCamera(false); setAudioTracks([]);
         setMediaIssue(issue); setConnectionLabel('Desconectado');
         setError(issue.message); onMediaError(issue.message); onSpeakingChanged([]);
@@ -177,8 +181,12 @@ export default function CallPanel({ call, packet, onEnd, onNotice, onRequestPres
           if (!cancelled) setPlaylist(data.playlist);
         }
       } catch (err) {
-        if (!cancelled && !intentionalDisconnect.current) { const issue = roomConnectionFailure(err);
+        if (!cancelled && !intentionalDisconnect.current) {
+          await monitor?.sample();
+          if (cancelled || intentionalDisconnect.current) return;
+          const issue = roomConnectionFailure(err);
           if (tryingRelay && issue.kind === 'connection') issue.message = 'Não foi possível conectar pela rota TURN do serviço (RTC-TURN). Nenhuma rota de mídia utilizável foi confirmada.';
+          if (monitor) issue.message += ' [' + monitor.summary() + ']';
           setMediaIssue(issue); setError(issue.message); onMediaError(issue.message); noticeRef.current(issue.message); setConnectionLabel('Falha na conexão'); await room.disconnect(); }
       }
     } });
@@ -192,6 +200,7 @@ export default function CallPanel({ call, packet, onEnd, onNotice, onRequestPres
       projectionTracks.current.forEach(track => track.stop());
       projectionTracks.current = [];
       if (objectUrl.current) URL.revokeObjectURL(objectUrl.current);
+      monitor?.dispose();
       room.removeAllListeners();
       onMicrophoneState(false); onConnectionState(false); onRemoteAudioState(false); onSpeakingChanged([]);
       mediaTransition.current = lifecycle.dispose();
@@ -371,6 +380,7 @@ export default function CallPanel({ call, packet, onEnd, onNotice, onRequestPres
     <div className="call-heading"><div className="eyebrow"><span className={connected ? 'live-dot' : 'offline-dot'} />{call.mode === 'projection' ? 'SALA DE PROJEÇÃO' : call.mode === 'video' ? 'CHAMADA DE VÍDEO' : 'CHAMADA DE VOZ'}</div><span className="subtle">{connectionLabel}{call.audience ? ' · ouvinte' : ' · participante'}</span><button className="icon-button" title="Minimizar sala e continuar ouvindo" aria-label="Minimizar sala e continuar ouvindo" onClick={onMinimize}><ChevronDown size={18} /></button></div>
     <div className="call-title-row"><h2>{call.title}</h2><span className="pill">{displayTiles.length || '—'} participantes</span></div>
     {error && <div className="inline-error" role="alert"><AlertCircle size={16} />{error}</div>}{error && mediaIssue?.kind === 'update' && <button type="button" className="button secondary small" onClick={onReload}>Atualizar interface</button>}{error && mediaIssue?.retry && <button type="button" className="button secondary small reconnect-media" disabled={busy} onClick={() => void reconnectMedia()}>Reconectar chamada · dispositivos desligados</button>}{error && mediaIssue?.kind === 'connection' && call.provider === 'livekit' && <button type="button" className="button secondary small" disabled={busy} onClick={() => void reconnectMedia(!preferredRelay.current)}>{preferredRelay.current ? 'Tentar rota normal' : 'Tentar via TURN do serviço'}</button>}
+    {diagnostic && <details className="rtc-diagnostic"><summary>Diagnóstico local da conexão</summary><pre>{diagnostic}</pre><small>Somente estados e contagens; sem dados pessoais. Apagado ao fechar a página.</small></details>}
     {call.mode === 'projection' && call.canManageProjection && !call.audience && <div className="projection-host">
       {localSource ? <video ref={player} src={localSource} crossOrigin={localSource.startsWith('blob:') ? undefined : 'anonymous'} controls playsInline autoPlay
         onPlaying={() => { void publishProjection(); }}

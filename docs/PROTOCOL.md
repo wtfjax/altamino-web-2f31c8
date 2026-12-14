@@ -77,3 +77,22 @@ Não há renovação automática após fracasso inicial. Recuperação limitada 
 permanece para queda de conexão já estabelecida; não mascara remoção do serviço.
 Essas alterações removem espera acumulada, mas não comprovam causa ou solução
 da queda periódica relatada.
+
+
+## Diagnóstico RTC local e sanitizado
+
+O código `RTC-ICE` sozinho é uma classificação ampla, não prova expiração de
+credencial nem determina a causa da queda. `rtc-diagnostics.js` observa eventos
+reais de sinalização/transporte e consulta getStats sem alterar as conexões.
+Usa eventos internos do engine/PCTransport da versão travada em package-lock;
+se esses eventos mudarem, o diagnóstico pode ficar indisponível, nunca inventado.
+
+A interface mostra estados ICE/PeerConnection/negociação de RX e TX, confirmação
+do join de sinalização, contagens de candidatos, relays, pares e pacotes de áudio.
+Histórico limitado a 12 eventos em memória, sem timers/polling, gravação em
+disco, telemetria ou envio ao servidor. Não exporta SDP, endereço IP, URL TURN,
+tokens, identificadores de candidato/participante, SSRC, mídia ou mensagens.
+O estado anterior ao teardown é preservado porque o SDK pode fechar os PCs antes
+de rejeitar connect. O resumo acompanha erros; o histórico fica nos controles
+da sala, em “Diagnóstico local da conexão”. Isso é instrumentação, não correção
+ou validação da causa da falha.

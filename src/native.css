@@ -261,3 +261,4 @@
 .native-chat .composer-call-button.native-join-call{display:flex;gap:5px;justify-content:center;align-items:center;min-width:88px;width:auto;padding:0 10px;height:38px;border-radius:22px;background:#5ed700;color:white;font-size:13px;font-weight:700}
 .native-chat .composer-call-button.native-join-call .apk-icon{width:24px;height:24px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.rtc-diagnostic{margin:8px 0;padding:8px;border:1px solid #8885;border-radius:6px;font-size:11px}.rtc-diagnostic summary{cursor:pointer}.rtc-diagnostic pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:180px;overflow:auto;font-size:10px}
